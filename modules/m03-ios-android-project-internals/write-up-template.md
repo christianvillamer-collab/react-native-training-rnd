@@ -494,17 +494,6 @@ from `app.config.js`.
   `$(PRODUCT_BUNDLE_IDENTIFIER)`, `CFBundleShortVersionString = 1.0.0`, `CFBundleVersion = 1`) and
   `ios/PersonalProfile.xcodeproj/project.pbxproj` (`PRODUCT_BUNDLE_IDENTIFIER =
   org.name.PersonalProfileApp`, `MARKETING_VERSION = 1.0`, `CURRENT_PROJECT_VERSION = 1`).
-- **Brief scope coverage.** Where each `brief.md` / `tasks.md` item is answered:
-
-  | Item | Covered in |
-  | --- | --- |
-  | Name, icon, bundle ID / application ID | “What I built” table |
-  | Version number vs build number | “Why it's built this way” |
-  | Splash screen | “What I built” + the optional splash step; **not exercised**, open item |
-  | Custom URL schemes | “How to build it” (`About scheme`) |
-  | `minSdk` / `compileSdk` / `targetSdk` | “Why it's built this way” + the `dumpsys` command |
-  | Three profiles build and install side by side | This section |
-  | Native-folder locations | This section |
 
 - **Open items.** The personal-account duplicate EAS project is unused and needs a decision; the
   `production` profile is internal/APK for this proof rather than store-oriented; the splash screen
